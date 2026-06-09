@@ -1,0 +1,51 @@
+ .pricing-section {
+    padding: 56px 40px;
+    background: #fff;
+    max-width: 900px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #111;
+  }
+
+.pricing-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+  .pricing-col {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .pricing-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 16px;
+    color: #222;
+    gap: 16px;
+  }
+
+  .pricing-name {
+    font-weight: 400;
+    color: #222;
+  }
+
+  .pricing-price {
+    font-weight: 500;
+    color: #b5a06a;
+    flex-shrink: 0;
+  }
+
