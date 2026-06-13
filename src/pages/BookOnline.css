@@ -1,0 +1,120 @@
+.book-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.book-form-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+.book-form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.book-form-header h2 {
+  font-size: 1.75rem;
+  color: #1a1a1a;
+}
+
+.btn-snug {
+  background: transparent;
+  border: 1px solid #ccc;
+  color: #555;
+  padding: 0.3rem 0.85rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-snug:hover {
+  border-color: #8b4513;
+  color: #8b4513;
+}
+
+.book-form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.book-form-card label {
+  font-weight: 500;
+  color: #333;
+  margin-top: 0.25rem;
+}
+
+.book-form-card select,
+.book-form-card input,
+.book-form-card textarea {
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.book-form-card select:focus,
+.book-form-card input:focus,
+.book-form-card textarea:focus {
+  border-color: #8b4513;
+}
+
+.book-form-card textarea {
+  resize: vertical;
+}
+
+.book-form-card .btn-primary {
+  padding: 0.85rem;
+  background: #8b4513;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 0.5rem;
+}
+
+.book-form-card .btn-primary:hover {
+  background: #6b3410;
+}
+
+.book-form-card .btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.book-success {
+  color: #2e7d32;
+  font-size: 0.9rem;
+  text-align: center;
+  background: #e8f5e9;
+  padding: 0.6rem;
+  border-radius: 6px;
+}
+
+.book-error {
+  color: #d32f2f;
+  font-size: 0.9rem;
+  text-align: center;
+  background: #fdecea;
+  padding: 0.6rem;
+  border-radius: 6px;
+}
+

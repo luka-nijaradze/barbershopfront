@@ -1,0 +1,81 @@
+.footer {
+  background: #111;
+  color: #aaa;
+  padding: 3rem 2rem 0;
+  font-size: 0.9rem;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1.5fr;
+  gap: 2.5rem;
+}
+
+.footer-col h4 {
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer-col p {
+  margin-bottom: 0.4rem;
+  line-height: 1.6;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #b8ab8a;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.footer-tagline {
+  color: #777;
+  line-height: 1.6;
+  max-width: 260px;
+}
+
+.footer-phone {
+  color: #b8ab8a;
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+
+.footer-email {
+  color: #b8ab8a;
+}
+
+.footer-map iframe {
+  width: 100%;
+  height: 160px;
+  border-radius: 8px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #222;
+  margin-top: 2.5rem;
+  padding: 1.25rem 0;
+  text-align: center;
+  color: #555;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .footer-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .footer-tagline {
+    max-width: none;
+  }
+  .footer-map-col {
+    order: -1;
+  }
+}

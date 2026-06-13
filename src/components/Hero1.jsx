@@ -1,3 +1,4 @@
+import { useNavigate } from "react-router-dom";
 import "./Hero1.css";
 import barberImage from "./images/barber.png";
 
@@ -20,43 +21,33 @@ function PhoneIcon() {
 }
 
 function Hero1() {
+  const navigate = useNavigate();
+
   return (
-    <>
-      <header className="navbar">
-        <div className="logo">Logo</div>
-
-        <nav className="nav-links">
-          <a href="#home">Home</a>
-          <a href="#team">Our Team</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </header>
-
-      <section className="hero">
-        <div className="hero-left">
-          <p className="hero-welcome">Welcome to</p>
-          <h1 className="hero-title">
-            Barbershop in
-            <br />
-            Manhattan
-            <br />
-            <span>New York</span>
-          </h1>
-          <div className="hero-info">
-            <div className="hero-info-row">
-              <LocationIcon />
-              <span>254 W 27ST ST, NEW YORK, NY 10001</span>
-            </div>
-            <div className="hero-info-row">
-              <PhoneIcon />
-              <span>(212) 123-4567</span>
-            </div>
+    <section className="hero">
+      <div className="hero-left">
+        <p className="hero-welcome">Welcome to</p>
+        <h1 className="hero-title">
+          Barbershop in
+          <br />
+          Manhattan
+          <br />
+          <span>New York</span>
+        </h1>
+        <div className="hero-info">
+          <div className="hero-info-row">
+            <LocationIcon />
+            <span>254 W 27ST ST, NEW YORK, NY 10001</span>
           </div>
-          <button className="btn-primary">Book Online</button>
+          <div className="hero-info-row">
+            <PhoneIcon />
+            <span>(212) 123-4567</span>
+          </div>
         </div>
-        <img className="hero-image" src={barberImage} alt="Barber" />
-      </section>
-    </>
+        <button className="hero-btn" onClick={() => navigate("/book")}>Book Online</button>
+      </div>
+      <img className="hero-image" src={barberImage} alt="Barber" />
+    </section>
   );
 }
 

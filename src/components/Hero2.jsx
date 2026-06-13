@@ -1,8 +1,10 @@
 import React from 'react'
+import { useNavigate } from 'react-router-dom'
 import './Hero2.css'
 import whyBg from './images/whyBg.png';
 
 function Hero2() {
+  const navigate = useNavigate();
   return (
     <>
       <section className="why-section">
@@ -50,7 +52,7 @@ function Hero2() {
                 </div>
               ))}
             </div>
-            <button className="btn-book-white">Book Online</button>
+            <button className="btn-book-white" onClick={() => navigate("/book")}>Book Online</button>
           </div>
         </div>
       </section>
